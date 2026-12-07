@@ -36,7 +36,7 @@ python -m pytest -v
 
 ```bash
 docker build -t practica-final-devops .
-docker run -d -p 8080:8080 practica-final-devops
+docker run -d -p 8081:8080 practica-final-devops
 ```
 
 ## Pipeline CI/CD
