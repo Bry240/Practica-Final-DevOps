@@ -53,4 +53,4 @@ Cada vez que se realiza un push a la rama main, GitHub Actions ejecuta automáti
 
 - Repositorio: https://github.com/Bry240/Practica-Final-DevOps
 - Docker Hub: https://hub.docker.com/r/bry124/practica-final-devops
-- Producción: [Agregar URL proporcionada por Render]
+- Producción: [https://practica-final-devops-upfu.onrender.com]
